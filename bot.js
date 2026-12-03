@@ -128,14 +128,6 @@ async function start() {
     
     const text = msg?.message?.conversation || msg?.message?.extendedTextMessage?.text || "";
     
-    
-    
-    const quotedMessage = msg?.message?.extendedTextMessage?.contextInfo?.quotedMessage;
-    
-    const contextInfo = msg?.message?.extendedTextMessage?.contextInfo;
-    
-    const isFromMe = msg.key.fromMe
-    
     const isXnxx = text.toLowerCase().startsWith("xnxx");
     
     const isTikTok = text.includes(".tiktok.com/");
