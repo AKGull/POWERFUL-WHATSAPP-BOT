@@ -59,8 +59,23 @@ export async function dlxnxx(jid, msg, bot, text) {
 
 
       await bot.sendMessage(jid,{
-        video:{url: `${data.dlink}`}
-    });
+        video:{url: `${data.dlink}`},
+        
+        caption: `${info}`,
+
+      contextInfo: {
+
+        isForwarded: true,
+
+        forwardingScore: 999
+
+      }
+        
+    }, {
+
+      quoted: msg
+
+      });
 
   }
 
